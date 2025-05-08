@@ -55,11 +55,4 @@ _Последнее обновление: 8 мая 2025_
 
 ---
 
-### 🔍 Где искать помощь?
-- [Issues](https://github.com/your-repo/issues) — баги и предложения
-- [Discussions](https://github.com/your-repo/discussions) — обсуждение разработки
-- [**Telegram-чат команды**](https://t.me/+O1n5m7iK-JI3ZmQ6)
-
----
-
 ℹ️ Эта документация постоянно обновляется. Хотите что-то добавить? Сделайте **Pull Request**! 🚀
